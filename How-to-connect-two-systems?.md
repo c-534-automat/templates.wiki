@@ -14,7 +14,7 @@
         7. Na liście odnajdujemy nasz mikroserwis i klikamy w jego nazwę.
 
         8. Przechodzimy na zakładkę "Tranformations", gdzie piszemy kod transformacji w języku python, po czym klikamy przycisk "Save" i "Run". Istnieje możliwość uruchomienia mikro serwisu klikając ikonę play na liście przy stworzonym mikro serwisie.
-
+### Wynik Uruchomienia
 Wynik uruchomienia procesu można zobaczyć klikając w zakładkę "Monitoring", a następnie w zakładkę "Logs". Z listy dostępnych mikro serwisów wybieramy stworzony wcześniej mikro serwis i klikamy przycisk "Search". Wynik uruchomienia procesu jest także dostępny w kolumnie "Result" lub w zakładce "Logs" po kliknięciu w nazwę naszego mikro serwisu na liście wszystkich mikro serwisów.
 
 Zestawiony wyżej proces można zobaczyć na stronie: 
