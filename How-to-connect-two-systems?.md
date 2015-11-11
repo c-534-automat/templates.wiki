@@ -26,6 +26,6 @@
 Wynik uruchomienia procesu można zobaczyć klikając w zakładkę "Monitoring", a następnie w zakładkę "Logs". Z listy dostępnych mikro serwisów wybieramy stworzony wcześniej mikro serwis i klikamy przycisk "Search". Wynik uruchomienia procesu jest także dostępny w kolumnie "Result" lub w zakładce "Logs" po kliknięciu w nazwę naszego mikro serwisu na liście wszystkich mikro serwisów.
 
 
-### 3. Przykład zestawionego mikroseriwsu.
+### 3. Przykład zestawionego mikro serwisu.
 
 <https://github.com/C-534/examples/blob/master/zendesk/leankit/create_ticket_with_create_card.json>
