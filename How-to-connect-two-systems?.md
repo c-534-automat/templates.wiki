@@ -5,7 +5,7 @@
 
         3. W polu "Microservice name" wpisujemy nazwę naszego procesu np. "Create ticket with create card". 
 
-        4. W polu "Input connector settings" wybieramy konektor wejściowy np. "Zendesk, v1.0" i uzupełniany   konfiguracje w formacie json.
+        4. W polu "Input connector settings" wybieramy konektor wejściowy np. "Zendesk, v1.0" i uzupełniany>    konfiguracje w formacie json.
 
         5.  W polu "output connector settings" wybieramy konektor wyjściowy np. "Leankit Kanban, v1.0" i uzupełniany konfiguracje w formacie json.
 
