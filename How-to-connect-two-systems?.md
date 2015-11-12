@@ -20,7 +20,8 @@ Let's start!
 1. As an Input Connector choose "Zendesk, v1.0". 
 1. Paste those input connector settings (fill in with your Zendesk account details):
 
-```{
+```json
+{
   "api_url":"https://INSERT_YOUR_DOMAIN_HERE.zendesk.com/api/v2",
   "api_method":"/tickets.json",
   "http_method":"POST",
