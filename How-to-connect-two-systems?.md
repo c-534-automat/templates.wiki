@@ -4,12 +4,17 @@ Thanks to this integration you'll be able to get all of your tickets from Zendes
 
 In order to create this integration on your **c-534.io** account you'll need to create one microservice.
 
+What you'll need to proceed:
+* **c-534.io** account
+* **Zendesk** account with at least one ticket created
+* **LeanKit** account
+
 Let's start!
 
 ### 1. How to create a microservice.
 
-1. dwd
-1. sdsd
+1. Login to your **c-534.io** account
+1. 
 
 
 1. On the left sidebar click "Microservices".
