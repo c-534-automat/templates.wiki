@@ -50,8 +50,7 @@ Let's start!
     404,
     500
   ]
-}
-```
+}```
 6. As an Onput Connector choose "Leankit Kanban, v1.0". 
 7. Uzupełniany konfiguracje w formacie json. 
 8. Klikamy w przycisk "Save & Exit".
