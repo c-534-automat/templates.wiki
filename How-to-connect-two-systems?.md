@@ -20,36 +20,33 @@ Let's start!
 1. As an Input Connector choose "Zendesk, v1.0". 
 1. Paste those input connector settings (fill in with your Zendesk account details):
     {
-  "api_url":"https://INSERT_YOUR_DOMAIN_HERE.zendesk.com/api/v2",
-  "api_method":"/tickets.json",
-  "http_method":"POST",
-  "headers":{},
-  "user":{
-    "email":"INSERT_YOUR_EMAIL_HERE",
-    "api_token":"INSERT_YOUR_API_TOKEN_HERE"
-  },
-  "rest_data":{
-    "ticket":{
-      "tags":[
-        "tag_printer",
-        "tag_fire"
-      ],
-      "subject":"My printer is on fire!",
-      "comment":{
-        "body":"The smoke is very colorful."
+      "api_url":"https://INSERT_YOUR_DOMAIN_HERE.zendesk.com/api/v2",
+      "api_method":"/tickets.json",
+      "http_method":"POST",
+      "headers":{},
+      "user":{
+        "email":"INSERT_YOUR_EMAIL_HERE",
+        "api_token":"INSERT_YOUR_API_TOKEN_HERE"
       },
-      "requester":{
-        "email":"thecustomer@domain.com",
-        "name":"The Customer"
+      "rest_data":{
+        "ticket":{
+          "tags":[
+            "tag_printer",
+            "tag_fire"
+          ],
+          "subject":"My printer is on fire!",
+          "comment":{
+            "body":"The smoke is very colorful."
+          },
+          "requester":{
+            "email":"thecustomer@domain.com",
+            "name":"The Customer"
+          },
+          "priority":"high"
+        }
       },
-      "priority":"high"
+      "error_codes":[404, 500]
     }
-  },
-  "error_codes":[
-    404,
-    500
-  ]
-}
 1. As an Onput Connector choose "Leankit Kanban, v1.0". 
 1.
 7. Uzupełniany konfiguracje w formacie json. 
