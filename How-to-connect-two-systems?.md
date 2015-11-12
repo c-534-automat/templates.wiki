@@ -13,14 +13,10 @@ Let's start!
 
 ### 1. How to create a microservice.
 
-1. Login to your **c-534.io** account
-1. 
-
-
+1. Login to your **c-534.io** account.
 1. On the left sidebar click "Microservices".
-
-2. Klikamy w przycisk "New Microservice".
-
+![](http://postimg.org/image/ly5jmk89d/full/)
+1. 
 3. W polu "Microservice name" wpisujemy nazwę naszego procesu np. "Create ticket with create card". 
 
 4. W polu "Input connector settings" wybieramy konektor wejściowy np. "Zendesk, v1.0". 
