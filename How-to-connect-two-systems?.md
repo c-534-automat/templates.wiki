@@ -1,6 +1,8 @@
-### 1. Zestawienie przykładowego procesu.
+In this example I'll show you how to connect Zendesk with LeanKit using **c-534.io** platform.
 
-1. Klikamy w zakładkę "Microservice".
+### 1. How to create a microservice.
+
+1. On the left sidebar click "Microservices".
 
 2. Klikamy w przycisk "New Microservice".
 
