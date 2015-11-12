@@ -1,12 +1,16 @@
 In this example I'll show you how to connect Zendesk with LeanKit using **c-534.io** platform.
 
-Thanks to this integration you'll be able to get all of your tickets from Zendesk and create 1 LeanKit card for every ticket.
+Thanks to this integration you'll be able to get all of your tickets from Zendesk and create 1 card in LeanKit for every ticket.
 
 In order to create this integration on your **c-534.io** account you'll need to create one microservice.
 
 Let's start!
 
 ### 1. How to create a microservice.
+
+1. dwd
+1. sdsd
+
 
 1. On the left sidebar click "Microservices".
 
