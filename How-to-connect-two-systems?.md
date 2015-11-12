@@ -15,7 +15,7 @@ Let's start!
 
 1. Login to your **c-534.io** account.
 1. On the left sidebar click "Microservices".
-![](http://postimg.org/image/ly5jmk89d/full/)
+![](http://s24.postimg.org/bbbqh5043/01_new_microservice.png)
 1. 
 3. W polu "Microservice name" wpisujemy nazwę naszego procesu np. "Create ticket with create card". 
 
