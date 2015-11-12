@@ -14,12 +14,11 @@ Let's start!
 ### 1. How to create a microservice.
 
 1. Login to your **c-534.io** account.
-1. On the left sidebar click "Microservices".
+2. On the left sidebar click "Microservices".
 ![](https://github.com/C-534/documentation/raw/master/images/01_new_microservice.png)
-1. Fill in the "Microservice name" with e.g.: "Get all Zendesk tickets and create cards in LeanKit".
-1. As an Input Connector choose "Zendesk, v1.0". 
-1. Paste those input connector settings (fill in with your Zendesk account details):
-
+3. Fill in the "Microservice name" with e.g.: "Get all Zendesk tickets and create cards in LeanKit".
+4. As an Input Connector choose "Zendesk, v1.0". 
+5. Paste those input connector settings (fill in with your Zendesk account details):
 ```json
 {
   "api_url":"https://INSERT_YOUR_DOMAIN_HERE.zendesk.com/api/v2",
@@ -53,9 +52,7 @@ Let's start!
   ]
 }
 ```
-
-1. As an Onput Connector choose "Leankit Kanban, v1.0". 
-1.
+6. As an Onput Connector choose "Leankit Kanban, v1.0". 
 7. Uzupełniany konfiguracje w formacie json. 
 8. Klikamy w przycisk "Save & Exit".
 9. Na liście odnajdujemy nasz mikroserwis i klikamy w jego nazwę.
