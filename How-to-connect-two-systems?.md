@@ -1,25 +1,26 @@
 ### 1. Zestawienie przykładowego procesu.
-        1. Klikamy w zakładkę "Microservice".
 
-        2. Klikamy w przycisk "New Microservice".
+1. Klikamy w zakładkę "Microservice".
 
-        3. W polu "Microservice name" wpisujemy nazwę naszego procesu np. "Create ticket with create card". 
+2. Klikamy w przycisk "New Microservice".
 
-        4. W polu "Input connector settings" wybieramy konektor wejściowy np. "Zendesk, v1.0". 
+3. W polu "Microservice name" wpisujemy nazwę naszego procesu np. "Create ticket with create card". 
 
-        5. Uzupełniany konfiguracje w formacie json.
+4. W polu "Input connector settings" wybieramy konektor wejściowy np. "Zendesk, v1.0". 
 
-        6.  W polu "output connector settings" wybieramy konektor wyjściowy np. "Leankit Kanban, v1.0". 
+5. Uzupełniany konfiguracje w formacie json.
 
-        7. Uzupełniany konfiguracje w formacie json. 
+6.  W polu "output connector settings" wybieramy konektor wyjściowy np. "Leankit Kanban, v1.0". 
 
-        8. Klikamy w przycisk "Save & Exit".
+7. Uzupełniany konfiguracje w formacie json. 
 
-        9. Na liście odnajdujemy nasz mikroserwis i klikamy w jego nazwę.
+8. Klikamy w przycisk "Save & Exit".
 
-        10. Przechodzimy na zakładkę "Tranformations", gdzie piszemy kod transformacji w języku python. 
+9. Na liście odnajdujemy nasz mikroserwis i klikamy w jego nazwę.
+
+10. Przechodzimy na zakładkę "Tranformations", gdzie piszemy kod transformacji w języku python. 
    
-        11. Klikamy przycisk "Save" i pózniej "Run". 
+11. Klikamy przycisk "Save" i pózniej "Run". 
             * Istnieje możliwość uruchomienia mikro serwisu klikając ikonę play na liście przy stworzonym mikro serwisie.
         
 ### 2. Wynik uruchomienia.
