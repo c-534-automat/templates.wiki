@@ -4,7 +4,7 @@ In this example I'll show you how to create a simple integration between Service
 
 Thanks to this integration you'll be able to synchronize your **ServiceNow** incidents to **LeanKit** cards in one step.
 
-In order to create this integration on your **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account you'll need to create one **Microservice**.
+In order to create this integration on your **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account you'll need to create one **Microservice** in **<a href="http://app.c-534.io" target="_blank">c-534.io</a>**. If you want to know what a **Microservice** is please go ahead and read about it on our [wiki page](https://github.com/c-534/documentation/wiki/2.-Quick-Start#microservice)!
 
 What you'll need to proceed:
 * **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account (you can <a href="https://app.c-534.io/profile/register" target="_blank">register</a> for a free trial)
@@ -14,15 +14,19 @@ What you'll need to proceed:
 **Let's start!**  
 
 ## LeanKit setup
-From LeanKit you will need to choose and get your desired board Id and lane Id where you want new cards to be created by the integration.
-1. To get your board id just open your LeanKit board in browser, you should see a similar url:
+From LeanKit you will need to choose and get your desired board Id and lane Id where you want new cards to be created by the integration.   
+
+1. To get your board id just open your LeanKit board in browser, you should see a similar url:  
 ```
 https://{accountname}.leankit.com/kanban/api/boards/{boardId}
-```
-2. When you have board id the you will need also lane Id and Card Type Id. To get those please use this url:
+```  
+So what you need is the {boardId} part. Copy this information e.g. into the text editor, you will need this later.
+
+2. You will need also Lane Id and Card Type Id. To get those please use this url:
 ```
 https://{accountname}.leankit.com/kanban/api/board/{boardId}/GetBoardIdentifiers
 ```
+Fill in this url with your accountname and Board Id from the step above and paste into your browser address bar. After hitting enter you will see a JSON API response with all Card Types Ids and Lanes available on chosen board. Please choose one desired Card Type Id and one Lane Id and copy this for later use.
 
 ## c-534.io setup
 1. Import a ready Microservice code from our github repository to your **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account just by clicking this <a href="https://app.c-534.io/microservice/template-add/https://raw.githubusercontent.com/c-534/templates/master/servicenow/leankit/create_leankit_card_from_servicenow_notification.json" target="_blank">link</a>. This Microservice task will be to create new cards in LeanKit when new Incidents would be created in ServiceNow. Fill in with your LeanKit data like in the green box below:
