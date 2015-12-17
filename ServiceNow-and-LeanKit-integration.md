@@ -14,11 +14,14 @@ What you'll need to proceed:
 **Let's start!**  
 ## c-534.io setup
 1. Import a ready Microservice code from our <a href="https://app.c-534.io/microservice/template-add/https://raw.githubusercontent.com/c-534/templates/master/servicenow/leankit/create_leankit_card_from_servicenow_notification.json" target="_blank">github repository</a> to your c-534.io account. This Microservice task will be to create new cards in LeanKit when new incidents would be created in ServiceNow.
+1. After clicking the "Save" button the url in your browser will be updated with url of newly created Microservice. You will need the last part of this url, e.g. https://app.c534.io/microservice/YOU_WILL_NEED_THIS_PART. It's called "urlsafe".
 
 ## ServiceNow setup
-1. Create a Business Rule in ServiceNow. It's like defining an action in response to new Incident created in ServiceNow.
+1. Add a new Business Rule in ServiceNow. It's like defining an action in response to new Incident created in ServiceNow.
 ![](https://github.com/c-534/templates/blob/master/_img/servicenow_business_rule_edited.png)
+1. Setup new Business Rule (fill in according to green boxes below):
 ![](https://github.com/c-534/templates/blob/master/_img/servicenow_business_rule_new_edited.png)
+1. Setup "Advanced" properties of Business Rule by pasting this JavaScript code:
 ```javascript
 function onAfter(current, previous) {
     try { 
@@ -37,4 +40,16 @@ function onAfter(current, previous) {
         var message = ex.getMessage();
     }
 }
+```
+![](https://github.com/c-534/templates/blob/master/_img/servicenow_business_rule_new_code_edited.png) 
+<ol start=4>
+<li>Click "Submit" to save newly created Business Rule.</li>
+<li>Now add a new "REST message" definition. It will be used by Business Rule.</li>
+</ol> 
+![](https://github.com/c-534/templates/blob/master/_img/servicenow_rest_message_edited.png)  
+1. Fill in the endpoint with c-534.io along with Microservice urlsafe you copied earlier in this tutorial. 
+![](https://github.com/c-534/templates/blob/master/_img/servicenow_rest_message_new_edited.png)
+The "Endpoint" you need to paste should be:
+```
+https://app.c-534.io/rest-json/URLSAFE_OF_YOUR_MICROSERVICE
 ```
