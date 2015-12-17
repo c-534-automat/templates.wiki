@@ -13,7 +13,9 @@ What you'll need to proceed:
 
 **Let's start!**  
 ## c-534.io setup
-1. Import a ready Microservice code from our <a href="https://app.c-534.io/microservice/template-add/https://raw.githubusercontent.com/c-534/templates/master/servicenow/leankit/create_leankit_card_from_servicenow_notification.json" target="_blank">github repository</a> to your c-534.io account. This Microservice task will be to create new cards in LeanKit when new incidents would be created in ServiceNow.
+1. Import a ready Microservice code from our github repository to your **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account just by clicking this <a href="https://app.c-534.io/microservice/template-add/https://raw.githubusercontent.com/c-534/templates/master/servicenow/leankit/create_leankit_card_from_servicenow_notification.json" target="_blank">link</a>. This Microservice task will be to create new cards in LeanKit when new Incidents would be created in ServiceNow. Fill in with your LeanKit data like in the green box below:
+![](https://github.com/c-534/templates/blob/master/_img/c534_new_microservice_edited.png)
+![](https://github.com/c-534/templates/blob/master/_img/c534_microservice_transformation_edited.png)
 1. After clicking the "Save" button the url in your browser will be updated with url of newly created Microservice. You will need the last part of this url, e.g. https://app.c534.io/microservice/YOU_WILL_NEED_THIS_PART. It's called "urlsafe".
 
 ## ServiceNow setup
