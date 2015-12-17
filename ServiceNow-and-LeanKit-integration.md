@@ -16,25 +16,32 @@ What you'll need to proceed:
 ## LeanKit setup
 From LeanKit you will need to choose and get your desired board Id and lane Id where you want new cards to be created by the integration.   
 
-1. To get your board id just open your LeanKit board in browser, you should see a similar url:  
+1. To get your Board Id just open your LeanKit board (where you want new cards to be created) in browser. You should see a similar url in your browsers' address bar:  
 ```
-https://{accountname}.leankit.com/kanban/api/boards/{boardId}
+https://{accountname}.leankit.com/Boards/View/{boardId}#workflow-view
 ```  
-So what you need is the {boardId} part. Copy this information e.g. into the text editor, you will need this later.
+Copy the {boardId} part e.g. into the text editor, you will need this later.
 
-2. You will need also Lane Id and Card Type Id. To get those please use this url:
+2. You will also need Lane Id from your LeankIt board and a Card Type Id. To get those please use this url:
 ```
 https://{accountname}.leankit.com/kanban/api/board/{boardId}/GetBoardIdentifiers
 ```
-Fill in this url with your accountname and Board Id from the step above and paste into your browser address bar. After hitting enter you will see a JSON API response with all Card Types Ids and Lanes available on chosen board. Please choose one desired Card Type Id and one Lane Id and copy this for later use.
+Fill in this url with your accountname and Board Id obtained the step above and paste it into your browsers' address bar. After hitting enter you should see a JSON API response with all Card Types Ids and Lanes available on chosen board. Please copy one desired Card Type Id and one Lane Id for later use.
+
+Now you have everything what's needed from LeanKit.
 
 ## c-534.io setup
-1. Import a ready Microservice code from our github repository to your **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account just by clicking this <a href="https://app.c-534.io/microservice/template-add/https://raw.githubusercontent.com/c-534/templates/master/servicenow/leankit/create_leankit_card_from_servicenow_notification.json" target="_blank">link</a>. This Microservice task will be to create new cards in LeanKit when new Incidents would be created in ServiceNow. Fill in with your LeanKit data like in the green box below:
+1. Import a ready Microservice code from our GitHub repository to your **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account just by clicking this <a href="https://app.c-534.io/microservice/template-add/https://raw.githubusercontent.com/c-534/templates/master/servicenow/leankit/create_leankit_card_from_servicenow_notification.json" target="_blank">link</a>. This Microservice task will be to create new cards in LeanKit when new Incidents would be created in ServiceNow. Fill in with your LeanKit data like in the green box below:
 ![](https://github.com/c-534/templates/blob/master/_img/c534_new_microservice_edited.png)
 1. Click "Save".
-1. Now go to "Transformation" tab and fill in your card type ID from LeanKit. This is the card type which will be created in LeanKit by the integration.
+1. Now go to "Transformation" tab and fill in your desired Card Type Id from LeanKit you obtained during "LeanKit setup". This is the card type which will be created in LeanKit by the integration.
 ![](https://github.com/c-534/templates/blob/master/_img/c534_microservice_transformation_edited.png)
-1. After clicking the "Save" button the url in your browser will be updated with url of newly created Microservice. You will need the last part of this url, e.g. https://app.c534.io/microservice/YOU_WILL_NEED_THIS_PART. It's called "urlsafe".
+1. After clicking the "Save" button the url in your browser will be updated with url of newly created Microservice. You will need the last part of this url, e.g.:
+```
+https://app.c534.io/microservice/YOU_WILL_NEED_THIS_PART
+```
+
+Now you are all set in c-534.io!
 
 ## ServiceNow setup
 1. Add a new Business Rule in ServiceNow. It's like defining an action in response to new Incident created in ServiceNow.
@@ -73,3 +80,9 @@ The "Endpoint" you need to paste should be:
 ```
 https://app.c-534.io/rest-json/URLSAFE_OF_YOUR_MICROSERVICE
 ```
+1. Now you can click "Submit" to save newly created REST message.
+
+Now you have everything configured in ServiceNow!
+
+## Now you have completed all the required steps!
+Create a new Incident in ServiceNow, in a matter of couple of seconds you should see a new card created in LeanKit. If something went wrong don't hesitate and <a href="http://www.c-534.io/contact-us/" target="_blank">contact us</a>. We will be glad to give you a hand!
