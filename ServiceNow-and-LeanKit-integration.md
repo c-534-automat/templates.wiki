@@ -45,7 +45,7 @@ Here are the neccessary steps to do that:
 ![](https://github.com/c-534/templates/blob/master/_img/c534_microservice_transformation_edited.png)
 1. After clicking the "Save" button the url in your browsers' bar will be updated with url of newly created **Microservice**. You will need the last part of this url (it's called "urlsafe"), e.g.:
 ```
-https://app.c534.io/microservice/YOU_WILL_NEED_THIS_PART
+https://app.c534.io/microservice/config/YOU_WILL_NEED_THIS_PART
 ```
 Copy your urlsafe for later use. It will be needed during **ServiceNow** setup.
 
