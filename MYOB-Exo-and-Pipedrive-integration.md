@@ -1,20 +1,23 @@
 # How to create an integration between MYOB Exo and Pipedrive? #
 
-In this example I'll show you how to create a simple integration between ServiceNow and LeanKit using **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** platform.
+In this example I'll show you how to create a simple integration between MYOB Exo and Pipedrive using **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** platform.
 
-This integration will create one **LeanKit** card when a new Incident will be created in **ServiceNow**.
+This integration will create one **MYOB Exo** Contact when a new Person will be created in **Pipedrive**.
 
 In order to create this integration on your **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account you'll need to create one **Microservice** in **<a href="http://app.c-534.io" target="_blank">c-534.io</a>**. If you want to know what a **Microservice** is please go ahead and read about it on our <a href="https://github.com/c-534/documentation/wiki/2.-Quick-Start#microservice" target="_blank">wiki page</a>!
 
 What you'll need to proceed:
 * **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account (you can <a href="https://app.c-534.io/profile/register" target="_blank">register</a> for a free trial)
-* **<a href="http://http://www.servicenow.com/" target="_blank">ServiceNow</a>** account (or you can use publicly available <a href="https://demo007.service-now.com/login.do" target="_blank">demo account</a>, User name: admin, Password: admin)
-* **<a href="http://leankit.com" target="_blank">LeanKit</a>** account (you can <a href="http://info.leankit.com/get-leankit" target="_blank">register</a> for a free trial)
+* **<a href="http://myob.com.au/products/medium-business/enterprise-solutions/exo-business-1258093884366" target="_blank">MYOB Exo</a>** API access
+* **<a href="http://pipedrive.com" target="_blank">Pipedrive</a>** account (you can <a href="https://app.pipedrive.com/register" target="_blank">register</a> for a free trial)
 
 **Let's start!**  
 
-## LeanKit setup
-From **LeanKit** you will need to get your chosen Board Id and Lane Id where you want new cards to be created by the integration.   
+## MYOB Exo setup
+From **MYOB Exo** you will need:
+* MYOB Exo API token
+* user name and password for the user with allowed API access
+* MYOB Exo API url (currently it will work only with on-premise MYOB Exo installations with enabled API access)
 
 Here's how to do it:
 
