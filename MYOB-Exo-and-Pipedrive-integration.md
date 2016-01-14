@@ -15,33 +15,20 @@ What you'll need to proceed:
 
 ## MYOB Exo setup
 From **MYOB Exo** you will need:
+* MYOB Exo API url (currently this tutorial will work only with on-premise MYOB Exo installations)
 * MYOB Exo API token
 * user name and password for the user with allowed API access
-* MYOB Exo API url (currently it will work only with on-premise MYOB Exo installations with enabled API access)
 
-Here's how to do it:
+Get all of these information, you will need this later.
 
-1. To get your Board Id just open your **LeanKit** board (where you want new cards to be created) in browser. You should see a similar url in your browsers' address bar:  
-```
-https://{accountname}.leankit.com/Boards/View/{boardId}#workflow-view
-```  
-Copy the {boardId} part e.g. into the text editor, you will need this later.
-<ol start=2>
-<li>You will also need Lane Id from your <strong>LeanKit</strong> board and a Card Type Id. To get those please use this url:</li>
-</ol> 
-```
-https://{accountname}.leankit.com/kanban/api/board/{boardId}/GetBoardIdentifiers
-```
-Fill in this url with your accountname and Board Id obtained the step above and paste it into your browsers' address bar. After hitting enter you should see a JSON API response with all Card Types Ids and Lanes available on chosen board. Please copy one desired Card Type Id and one Lane Id for later use.
-
-Now you have everything what's needed from **LeanKit**.
+Now you have everything what's needed from **MYOB Exo**.
 
 ## c-534.io setup
 To get started with this integration you will need to create one **Microservice** in **<a href="http://app.c-534.io" target="_blank">c-534.io</a>**.
 
-Here are the neccessary steps to do that:
+Here are the necessary steps to do that:
 
-1. Import a ready **Microservice** code from our **GitHub** repository to your **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account just by clicking this <a href="https://app.c-534.io/microservice/template-add/https://raw.githubusercontent.com/c-534/templates/master/servicenow/leankit/create_leankit_card_from_servicenow_notification.json" target="_blank">link</a>. This **Microservice** task will be to create new cards in **LeanKit** when new Incidents would be created in **ServiceNow**. The keys "board_id" and "lane_id" you obtained during the **LeanKit** setup. Fill in those plus your **LeanKit** user name and password like in the green box below:
+1. Import a ready **Microservice** code from our **GitHub** repository to your **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account just by clicking this <a href="https://app.c-534.io/microservice/template-add/https://raw.githubusercontent.com/c-534/templates/master/servicenow/leankit/create_leankit_card_from_servicenow_notification.json" target="_blank">link</a>. This **Microservice** task will be to create new Contacts in **MYOB Exo** when new Person would be created in **Pipedrive**. Fill below all the data you obtained during **MYOB Exo** setup:
 ![](https://github.com/c-534/templates/blob/master/_img/c534_new_microservice_edited.png).
 1. Click "Save".
 1. Now go to "Transformation" tab and fill in your desired Card Type Id from **LeanKit** you obtained during "LeanKit setup". This is the card type which will be created in **LeanKit** by the integration.
