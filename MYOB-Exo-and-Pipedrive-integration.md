@@ -28,7 +28,7 @@ To get started with this integration you will need to create one **Microservice*
 
 Here's how to do that:
 
-1. Import a ready **Microservice** code from our **GitHub** repository to your **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account just by clicking this <a href="https://app.c-534.io/microservice/template-add/https://raw.githubusercontent.com/c-534/templates/master/myob_exo/pipedrive/create_myob_exo_contact_from_pipedrive_notification.json" target="_blank">link</a>. This **Microservice** task will be to create new Contact in **MYOB Exo** when new Person would be created in **Pipedrive**. Fill below all the data you obtained during **MYOB Exo** setup:
+1. Import a ready **Microservice** code from our **GitHub** repository to your **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account just by clicking this <a href="https://app.c-534.io/microservice/template-add/https://raw.githubusercontent.com/c-534/templates/master/myob_exo/pipedrive/create_myob_exo_contact_from_pipedrive_notification.json" target="_blank">link</a>. This **Microservice** task will be to create new Contact in **MYOB Exo** when new Person would be created in **Pipedrive**. Fill below all the data you obtained during **MYOB Exo** setup (as outlined by the green box):
 ![](https://github.com/c-534/templates/blob/master/_img/c534_microservice_transformation_myob_exo_and_pipedrive_edited.png)
 1. Click "Save".
 1. After clicking the "Save" button the url in your browsers' bar will be updated with url of newly created **Microservice**. You will need the last part of this url (it's called "urlsafe"), e.g.:
@@ -40,7 +40,7 @@ Copy your urlsafe for later use. It will be needed during **Pipedrive** setup.
 Now you are all set in c-534.io!
 
 ## Pipedrive setup
-In **Pipedrive** you will need to setup a notification to c-534.io for an event when a new Person is added in Pipedrive. So let's get started!
+In **Pipedrive** you will need to setup a notification to **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** for an event when a new Person is added in Pipedrive. So let's get started!
 
 1. Go to your **Pipedrive** settings page.
 1. Choose "Push notifications" from the left panel.  
