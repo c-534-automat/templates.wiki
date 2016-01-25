@@ -1,28 +1,41 @@
 # How to create an integration between MYOB Exo and Pipedrive? #
 
-In this example I'll show you how to create a simple integration between **MYOB Exo** and **Pipedrive** using **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** platform.
+In this example I'll show you how to create a simple integration between **Salesforce** and **Pipedrive** using **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** platform.
 
-This integration will add one Contact in **MYOB Exo** when a new Person will be created in **Pipedrive**.
+This integration will add one Account in **Salesforce** when a new Organization will be created in **Pipedrive**.
 
 In order to create this integration on your **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account you'll need to create one **Microservice** in **<a href="http://app.c-534.io" target="_blank">c-534.io</a>**. If you want to know what a **Microservice** is please go ahead and read about it on our <a href="https://github.com/c-534/documentation/wiki/2.-Quick-Start#microservice" target="_blank">wiki page</a>!
 
 What you'll need to proceed:
 * **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account (you can <a href="https://app.c-534.io/profile/register" target="_blank">register</a> for a free trial)
-* **<a href="http://myob.com.au/products/medium-business/enterprise-solutions/exo-business-1258093884366" target="_blank">MYOB Exo</a>** API access (currently this tutorial will work only with on-premise MYOB Exo installations)
+* **<a href="salesforce.com" target="_blank">Salesforce</a>** account (you can <a href="https://www.salesforce.com/form/signup/freetrial-force-form.jsp" target="_blank">register</a> for a free trial)
 * **<a href="http://pipedrive.com" target="_blank">Pipedrive</a>** account (you can <a href="https://app.pipedrive.com/register" target="_blank">register</a> for a free trial)
 
 **Let's start!**  
 
-## MYOB Exo setup
-From **MYOB Exo** you will need:
-* MYOB Exo API url
-* MYOB Exo API token
-* user name and password for the user with allowed API access
+## Salesforce setup
+From **Salesforce** you will need:
+* Salesforce Consumer Key
+* Salesforce Consumer Secret
 
-Prepare all of these information, you will need this later.
+To get started with this integration you will need to create a new OAuth application in Salesforce. Here's how to do that:
 
-If you need help on how to setup **MYOB Exo** for API access please refer to the MYOB documentation:
-<a href="http://help.myob.com.au/exo/onthego/releasenotes/131/MYOB%20EXO%20Business%20Services%20Release%20Notes.pdf" target="_blank">MYOB EXO Business Services</a>.
+1. Login to your Salesforce account.
+1. Go to your accounts' "Setup Home".
+1. In "Quick find" box enter: "Apps".
+1. Select "Apps".
+1. Under the table "Connected Apps" click "New".
+1. Fill in the required fields.
+1. Check the box "Enable OAuth Settings".
+1. In the "Callback URL" box paste:
+```
+https://app.c-534.io/connect-salesforce-access-token
+```  
+1. From the "Available OAuth Scopes" list choose "Access and manage your data" and click "Add".
+1. Click "Save".
+1. Now copy-paste (into e.g. a text editor) your "Consumer Key" and "Consumer Secret". You will need this later.
+
+If you need more information what's going on here you can check the **Salesforce** <a href="https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/quickstart_oauth.htm" target="_blank">documentation</a>.
 
 Now you have everything what's needed from **MYOB Exo**.
 
@@ -31,7 +44,7 @@ To get started with this integration you will need to create one **Microservice*
 
 Here's how to do that:
 
-1. Import a ready **Microservice** code from our **GitHub** repository to your **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account just by clicking this <a href="https://app.c-534.io/microservice/template-add/https://raw.githubusercontent.com/c-534/templates/master/myob_exo/pipedrive/create_myob_exo_contact_from_pipedrive_notification.json" target="_blank">link</a>. This **Microservice** task will be to create new Contact in **MYOB Exo** when new Person would be created in **Pipedrive**. Fill below all the data you obtained during **MYOB Exo** setup (as outlined by the green box):
+1. Import a ready **Microservice** code from our **GitHub** repository to your **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account just by clicking this <a href="https://app.c-534.io/microservice/template-add/https://raw.githubusercontent.com/c-534/templates/master/myob_exo/pipedrive/create_myob_exo_contact_from_pipedrive_notification.json" target="_blank">link</a>. This **Microservice** task will be to create new Account in **Salesforce** when new Organization would be created in **Pipedrive**. Fill below all the data you obtained during **MYOB Exo** setup (as outlined by the green box):
 ![](https://github.com/c-534/templates/blob/master/_img/c534_microservice_transformation_myob_exo_and_pipedrive_edited.png)
 1. Click "Save".
 1. After clicking the "Save" button the url in your browsers' bar will be updated with url of newly created **Microservice**. You will need the last part of this url (it's called "urlsafe"), e.g.:
