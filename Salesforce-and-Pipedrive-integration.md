@@ -31,7 +31,7 @@ To get started with this integration you will need to create a new OAuth applica
 ```
 https://app.c-534.io/connect-salesforce-access-token
 ```  
-1. From the "Available OAuth Scopes" list choose "Access and manage your data" and click "Add".
+1. From the "Available OAuth Scopes" list choose "Full access (full)" and click "Add".
 1. Click "Save".
 1. Now copy-paste (into e.g. a text editor) your "Consumer Key" and "Consumer Secret". You will need this later.
 
