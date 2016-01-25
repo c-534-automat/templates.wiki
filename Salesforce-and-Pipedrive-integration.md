@@ -35,9 +35,9 @@ https://app.c-534.io/connect-salesforce-access-token
 1. Click "Save".
 1. Now copy-paste (into e.g. a text editor) your "Consumer Key" and "Consumer Secret". You will need this later.
 
-If you need more information what's going on here you can check the **Salesforce** <a href="https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/quickstart_oauth.htm" target="_blank">documentation</a>.
+If you need more information what's going on here you can check the **<a href="https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/quickstart_oauth.htm" target="_blank">Salesforce documentation</a>**.
 
-Now you have everything what's needed from **MYOB Exo**.
+Now you have everything what's needed from **Salesforce**.
 
 ## c-534.io setup
 To get started with this integration you will need to create one **Microservice** in **<a href="http://app.c-534.io" target="_blank">c-534.io</a>**.
