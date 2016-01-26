@@ -35,7 +35,7 @@ https://app.c-534.io/connect-salesforce-access-token
 1. Click "Save".
 1. Now copy-paste (into e.g. a text editor) your "Consumer Key" and "Consumer Secret". You will need this later.
 
-If you need more information what's going on here you can check the **<a href="https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/quickstart_oauth.htm" target="_blank">Salesforce documentation</a>**.
+If you need more information what's going on here, you can check the **<a href="https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/quickstart_oauth.htm" target="_blank">Salesforce documentation</a>** for more details.
 
 Now you have everything what's needed from **Salesforce**.
 
@@ -44,7 +44,19 @@ To get started with this integration you will need to create one **Microservice*
 
 Here's how to do that:
 
-1. Import a ready **Microservice** code from our **GitHub** repository to your **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account just by clicking this <a href="https://app.c-534.io/microservice/template-add/https://raw.githubusercontent.com/c-534/templates/master/myob_exo/pipedrive/create_myob_exo_contact_from_pipedrive_notification.json" target="_blank">link</a>. This **Microservice** task will be to create new Account in **Salesforce** when new Organization would be created in **Pipedrive**. Fill below all the data you obtained during **MYOB Exo** setup (as outlined by the green box):
+1. Login to your **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account.
+1. Go to "Company profile".  
+![](https://raw.githubusercontent.com/c-534/templates/master/_img/c534_company_profile_edited.png)
+1. Go to "Connections" tab.
+1. Click "Connect to" and from selector choose "salesforce".  
+![](https://raw.githubusercontent.com/c-534/templates/master/_img/c534_connect_to_salesforce_edited.png)
+1. In a popup window paste your "Consumer Key" and "Consumer Secret".  
+![](https://raw.githubusercontent.com/c-534/templates/master/_img/c534_connection_to_salesforce.png)
+1. Click "Connect to salesforce".
+1. Now click "Allow".  
+![](https://raw.githubusercontent.com/c-534/templates/master/_img/salesforce_allow_access.png)
+1. Now both - you Salesforce account and you c-534.io account are connected.
+1. Now import a ready **Microservice** code from our **GitHub** repository to your **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account just by clicking this <a href="https://app.c-534.io/microservice/template-add/https://raw.githubusercontent.com/c-534/templates/master/pipedrive/salesforce/create_a_new_account_in_salesforce_when_a_new_organization_is_added_to_pipedrive.json" target="_blank">link</a>. This **Microservice** task will be to create new Account in **Salesforce** when new Organization would be created in **Pipedrive**. Fill below your instance name from **Salesforce** (as outlined by the green box):
 ![](https://github.com/c-534/templates/blob/master/_img/c534_microservice_transformation_myob_exo_and_pipedrive_edited.png)
 1. Click "Save".
 1. After clicking the "Save" button the url in your browsers' bar will be updated with url of newly created **Microservice**. You will need the last part of this url (it's called "urlsafe"), e.g.:
@@ -81,4 +93,4 @@ added.person
 Now you have everything configured in **Pipedrive**!
 
 ## Now you have completed all the required steps!
-Now you can create a new Person in **Pipedrive**, in a matter of couple of seconds you should see a new Contact created in **MYOB Exo**. If something went wrong don't hesitate and <a href="http://www.c-534.io/contact-us/" target="_blank">contact us</a>. We will be glad to give you a hand!
+Now you can create a new Organization in **Pipedrive**, in a matter of couple of seconds you should see a new Account created in **Salesforce**. If something went wrong don't hesitate and <a href="http://www.c-534.io/contact-us/" target="_blank">contact us</a>. We will be glad to give you a hand!
