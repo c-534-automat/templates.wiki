@@ -8,7 +8,7 @@ In order to create this integration on your **<a href="http://app.c-534.io" targ
 
 What you'll need to proceed:
 * **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account (you can <a href="https://app.c-534.io/profile/register" target="_blank">register</a> for a free trial)
-* **<a href="salesforce.com" target="_blank">Salesforce</a>** account (you can <a href="https://www.salesforce.com/form/signup/freetrial-force-form.jsp" target="_blank">register</a> for a free trial)
+* **<a href="http://www.salesforce.com" target="_blank">Salesforce</a>** account (you can <a href="https://www.salesforce.com/form/signup/freetrial-sales.jsp" target="_blank">register</a> for a free trial)
 * **<a href="http://pipedrive.com" target="_blank">Pipedrive</a>** account (you can <a href="https://app.pipedrive.com/register" target="_blank">register</a> for a free trial)
 
 **Let's start!**  
@@ -35,7 +35,7 @@ https://app.c-534.io/connect-salesforce-access-token
 
 If you need more information what's going on here, you can check the **<a href="https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/quickstart_oauth.htm" target="_blank">Salesforce documentation</a>** for more details.
 
-Now you have everything what's needed from **Salesforce**.
+Now you have everything what's needed from **Salesforce**!
 
 ## c-534.io setup
 To get started with this integration you will need to create one **Microservice** in **<a href="http://app.c-534.io" target="_blank">c-534.io</a>**.
