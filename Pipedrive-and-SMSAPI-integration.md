@@ -54,11 +54,11 @@ Now you have everything configured in **Pipedrive**!
 
 ## c-534.io setup
 
-Now you are ready to create your second Microservice that will obtain the rest of the data needed in order to get proper transformation. In order to set up your Microservice quickly get your private API token from pipedrive and click this <a href="https://app.c-534.io/microservice/template-add/https://raw.githubusercontent.com/c-534-automat/templates/master/pipedrive/SMSAPI/02_get_data_of_a_person_and_make_smsapi_url.json" target="_blank">link</a> to create your second Microservice. Now use your token and put it into parameters as in the picture.
+Now you are ready to create your **second** Microservice that will obtain the rest of the data needed in order to get proper transformation. In order to set up your Microservice quickly get your private API token from pipedrive and click this <a href="https://app.c-534.io/microservice/template-add/https://raw.githubusercontent.com/c-534-automat/templates/master/pipedrive/SMSAPI/02_get_data_of_a_person_and_make_smsapi_url.json" target="_blank">link</a> to create your second Microservice. Now use your token and put it into parameters as in the picture.
 ![](https://raw.githubusercontent.com/c-534/templates/master/_img/pipedrive_create_second_microservice.png) 
 Go to **Transformation** and fill the data about your SMSAPI account: SMSAPI_USERNAME, SMSAPI_PASSWORD, SMSAPI_MESSAGE_TYPE. In order to find detailed information about types off messages check out the official SMSAPI documentation. You can also modify SMSAPI_MESSAGE to fulfil your needs. 
 
-Finally! Create your third microservice by clicking  <a href="https://app.c-534.io/microservice/template-add/https://raw.githubusercontent.com/c-534-automat/templates/master/pipedrive/SMSAPI/03_send_sms_through_a_url" target="_blank">here</a> and save it.  Your settings in third Microservice should looke like this:
+Finally! Create your **third** microservice by clicking  <a href="https://app.c-534.io/microservice/template-add/https://raw.githubusercontent.com/c-534-automat/templates/master/pipedrive/SMSAPI/03_send_sms_through_a_url" target="_blank">here</a> and save it.  Your settings in third Microservice should looke like this:
 ![](https://raw.githubusercontent.com/c-534/templates/master/_img/pipedrive_create_third_microservice.png)
 
 ## You have completed all the required steps!
