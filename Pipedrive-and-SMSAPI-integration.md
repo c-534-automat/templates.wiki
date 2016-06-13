@@ -17,7 +17,7 @@ What you'll need to proceed:
 1. Start by creating a microservice that will be recieving data about any changes from Pipedrive. Import a ready **Microservice** code from our **GitHub** repository to your **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account just by clicking this <a href="https://app.c-534.io/microservice/template-add/https://raw.githubusercontent.com/c-534-automat/templates/master/pipedrive/SMSAPI/01_obtain_the_push_data_and_get_persons_from_pipedrive.json" target="_blank">link</a>. This **Microservice** task will be to recieve PUSH notification from **Pipeline** after every action that you later describe. 
 Write the name of your first microservice and create a group for your integrated services :
 
-![](https://raw.githubusercontent.com/c-534/templates/master/_img/c534_microservice_transformation_pipedrive_and_salesforce_edited.png)
+![](https://raw.githubusercontent.com/c-534/templates/master/_img/pipedrive_create_first_microservice.png)  
 1. Click "Save".
 1. After clicking the "Save" button the url in your browsers' bar will be updated with url of newly created **Microservice**. You will need the last part of this url (it's called "urlsafe"), e.g.:
 ```
@@ -45,7 +45,7 @@ http://app.c-534.io/rest-json/HERE_URLSAFE_WHICH_YOU_OBTAINED_DURING_C-534_SETUP
 ```
 deal.updated
 ```
-![](https://raw.githubusercontent.com/c-534/templates/master/_img/pipedrive_create_first_microservice.png)  
+
 <ol start=6>
 <li>Click "Save"</li>
 </ol>
