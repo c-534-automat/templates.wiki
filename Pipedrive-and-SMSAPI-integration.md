@@ -27,6 +27,7 @@ Copy your urlsafe for later use. It will be needed during **Pipedrive** setup.
 
 Now you are all set for configuring **Pipedrive**!
 
+
 ## Pipedrive setup
 In **Pipedrive** you will need to setup a notification to **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** for an event when a new Organization is added in **Pipedrive**. So let's get started!
 
@@ -49,11 +50,13 @@ deal.updated
 <ol start=6>
 <li>Click "Save"</li>
 </ol>
-
+Go to **Personal** > **API** and grab your private token. It will be needed in **Transformation**.
 Now you have everything configured in **Pipedrive**!
 
 ## c-534.io setup
 
+You can start by configuring **Transformation** of the first **Microservice** that you've created at the beginning. Put your name of the second process (**process_name**) that you will create in a minute and pipedrive **token** that you've just saved. Optionally you can change the number and/or names of your **pipelines** if they differ from the lines you have in your account.
+![](https://raw.githubusercontent.com/c-534/templates/master/_img/pipedrive_SMSAPI_first_transformation.png)
 Now you are ready to create your **second** Microservice that will obtain the rest of the data needed in order to get proper transformation. In order to set up your Microservice quickly get your private API token from pipedrive and click this <a href="https://app.c-534.io/microservice/template-add/https://raw.githubusercontent.com/c-534-automat/templates/master/pipedrive/SMSAPI/02_get_data_of_a_person_and_make_smsapi_url.json" target="_blank">link</a> to create your second Microservice. Now use your token and put it into parameters as in the picture.
 ![](https://raw.githubusercontent.com/c-534/templates/master/_img/pipedrive_create_second_microservice.png) 
 Go to **Transformation** and fill the data about your SMSAPI account: SMSAPI_USERNAME, SMSAPI_PASSWORD, SMSAPI_MESSAGE_TYPE. In order to find detailed information about types off messages check out the official SMSAPI documentation. You can also modify SMSAPI_MESSAGE to fulfil your needs. 
