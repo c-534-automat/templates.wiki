@@ -17,7 +17,7 @@ Let's create and integrate your Microservices!
 1. Start by creating a Microservice that will be receiving data about any changes from Pipedrive. Import a ready **Microservice** code from our **GitHub** repository to your **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account. You can do it by clicking this <a href="https://app.c-534.io/Microservice/template-add/https://raw.githubusercontent.com/c-534-automat/templates/master/Pipedrive/SMSAPI/01_obtain_the_push_data_and_get_persons_from_Pipedrive.json" target="_blank">link</a>. **Microservice** task will be able to receive PUSH notification from **Pipeline** after every action that you later describe. 
 Write the name of your first Microservice and create a group for your integrated services :
 
-![](https://raw.githubusercontent.com/c-534/templates/master/_img/Pipedrive_create_first_Microservice.png)  
+![](https://raw.githubusercontent.com/c-534/templates/master/_img/pipedrive_create_first_microservice.png)  
 1. Click "Save".
 1. After clicking the "Save" button the url in your browsers' bar will be updated with url of newly created **Microservice**. You will need the last part of this url (it's called "urlsafe"), e.g.:
 ```
@@ -33,9 +33,9 @@ In **Pipedrive** you will need to setup a notification to **<a href="http://app.
 
 1. Go to your **Pipedrive** settings page.
 1. Choose "Push notifications" from the left panel.  
-![](https://github.com/c-534/templates/blob/master/_img/Pipedrive_push_notifications_edited.png)
+![](https://github.com/c-534/templates/blob/master/_img/pipedrive_push_notifications_edited.png)
 1. Click "Create new notification". 
-![](https://github.com/c-534/templates/blob/master/_img/Pipedrive_create_new_push_notifications_button_edited.png)
+![](https://github.com/c-534/templates/blob/master/_img/pipedrive_create_new_push_notifications_button_edited.png)
 1. In the field "URL" paste this prepared URL:
 ```
 http://app.c-534.io/rest-json/HERE_URLSAFE_WHICH_YOU_OBTAINED_DURING_C-534_SETUP
@@ -55,15 +55,15 @@ Now you have everything configured in **Pipedrive**!
 
 ## c-534.io setup
 
-You can start by configuring **Transformation** of the first **Microservice** that you've created at the beginning. Put your name of the second process (**process_name**) that you will create in a minute and Pipedrive **token** that you've just saved. Optionally you can change the number and/or names of your **pipelines** if they differ from the lines you have in your account.
-![](https://raw.githubusercontent.com/c-534/templates/master/_img/Pipedrive_SMSAPI_first_transformation.png)
+You can start by configuring **Transformation** of the first **Microservice** that you've created. Put your name of the second process (**process_name**) that you will create in a minute and your Pipedrive **token**. Optionally you can change the number and/or names of your **pipelines** if they differ from the lines on your account.
+![](https://raw.githubusercontent.com/c-534/templates/master/_img/pipedrive_SMSAPI_first_transformation.png)
 Now you are ready to create your **second** Microservice that will obtain the rest of the data needed in order to write transformation. In order to set up your Microservice copy your private **Pipedrive token** one more time and click this <a href="https://app.c-534.io/Microservice/template-add/https://raw.githubusercontent.com/c-534-automat/templates/master/Pipedrive/SMSAPI/02_get_data_of_a_person_and_make_smsapi_url.json" target="_blank">link</a> to create your second Microservice. Now use your token and put it into parameters as in the picture.
-![](https://raw.githubusercontent.com/c-534/templates/master/_img/Pipedrive_create_second_Microservice.png) 
-Go to **Transformation** and write the process name of the **third Microservice** that you will create in a minute. Then fill the data about your SMSAPI account: SMSAPI_USERNAME, SMSAPI_PASSWORD - is has to be MD5 password that you can find in your **SMSAPI settings** on your account, SMSAPI_MESSAGE_TYPE - ECO type is default, in order to find detailed information about other types of messages check out the official SMSAPI documentation [here](https://www.smsapi.pl/assets/files/api/SMSAPI_http_en.pdf), SMSAPI_TEL_NUM - change just a string with country phone prefix.
-![](https://raw.githubusercontent.com/c-534/templates/master/_img/Pipedrive_SMSAPI_second_transformation.png)
+![](https://raw.githubusercontent.com/c-534/templates/master/_img/pipedrive_create_second_microservice.png) 
+Go to **Transformation** and write the process name of the **third Microservice** that you will create in a minute. Then fill the data about your SMSAPI account: SMSAPI_USERNAME, SMSAPI_PASSWORD - is has to be MD5 password that you can find in your **SMSAPI settings**, SMSAPI_MESSAGE_TYPE - ECO type is default, to find detailed information about other types of messages check out the official SMSAPI documentation [here](https://www.smsapi.pl/assets/files/api/SMSAPI_http_en.pdf), SMSAPI_TEL_NUM - change just a string with country phone prefix.
+![](https://raw.githubusercontent.com/c-534/templates/master/_img/pipedrive_SMSAPI_second_transformation.png)
 
 Finally! Create your **third** Microservice by clicking  <a href="https://app.c-534.io/Microservice/template-add/https://raw.githubusercontent.com/c-534-automat/templates/master/Pipedrive/SMSAPI/03_send_sms_through_a_url.json" target="_blank">here</a> and save it.  Your settings in third Microservice should looke like this:
-![](https://raw.githubusercontent.com/c-534/templates/master/_img/Pipedrive_create_third_Microservice.png)
+![](https://raw.githubusercontent.com/c-534/templates/master/_img/pipedrive_create_third_microservice.png)
 
 ## You have completed all the required steps!
 Now you can move a Deal and in a matter of seconds, the contact person connected with a deal should receive an SMS. If something went wrong don't hesitate and <a href="http://www.c-534.io/contact-us/" target="_blank">contact us</a>. We will be glad to give you a hand!
